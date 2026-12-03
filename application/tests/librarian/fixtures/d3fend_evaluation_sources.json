@@ -1,0 +1,10 @@
+{
+  "version": "1.6.0",
+  "techniques": [
+    {"id": "D3-AL", "name": "Account Locking", "url": "https://d3fend.mitre.org/technique/d3f%3AAccountLocking/"},
+    {"id": "D3-MFA", "name": "Multi-factor Authentication", "url": "https://d3fend.mitre.org/technique/d3f%3AMulti-factorAuthentication/"},
+    {"id": "D3-DENCR", "name": "Disk Encryption", "url": "https://d3fend.mitre.org/technique/d3f%3ADiskEncryption/"},
+    {"id": "D3-ST", "name": "Session Termination", "url": "https://d3fend.mitre.org/technique/d3f%3ASessionTermination/"},
+    {"id": "D3-NM", "name": "Network Mapping", "url": "https://d3fend.mitre.org/technique/d3f%3ANetworkMapping/"}
+  ]
+}
